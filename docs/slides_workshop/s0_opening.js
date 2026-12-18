@@ -35,6 +35,9 @@
         </a>
         <a class="qr-slide-card" href="https://www.facebook.com/otter.oh" target="_blank" rel="noopener noreferrer">
           <img src="assets/qr_facebook.svg" alt="Facebook QR"><span>Facebook</span>
+        </a>
+        <a class="qr-slide-card" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978350" target="_blank" rel="noopener noreferrer">
+          <img src="assets/qr_ebook.svg" alt="eBook 구매 QR"><span>eBook 구매</span>
         </a>`;
       A(qrBox, 'fade', 0.2, { dur: 0.45 });
 

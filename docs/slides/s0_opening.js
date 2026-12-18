@@ -23,17 +23,20 @@
       A(tag, 'fade', 0, { dur: 0.4 });
 
       const qrBox = h('div', 'row abs', el);
-      qrBox.style.cssText = 'right:110px;top:170px;gap:20px';
-      qrBox.innerHTML = `<a class="qr-slide-card" href="https://www.linkedin.com/in/oh-sanghun-5a5b11b9/" target="_blank" rel="noopener noreferrer">
-          <img src="assets/qr_linkedin.svg" alt="LinkedIn QR"><span>LinkedIn</span>
+      qrBox.style.cssText = 'right:110px;top:170px;gap:14px';
+      qrBox.innerHTML = `<a class="qr-slide-card" href="https://www.linkedin.com/in/oh-sanghun-5a5b11b9/" target="_blank" rel="noopener noreferrer" style="padding:12px">
+          <img src="assets/qr_linkedin.svg" alt="LinkedIn QR" style="width:112px;height:112px"><span>LinkedIn</span>
         </a>
-        <a class="qr-slide-card" href="https://www.facebook.com/otter.oh" target="_blank" rel="noopener noreferrer">
-          <img src="assets/qr_facebook.svg" alt="Facebook QR"><span>Facebook</span>
+        <a class="qr-slide-card" href="https://www.facebook.com/otter.oh" target="_blank" rel="noopener noreferrer" style="padding:12px">
+          <img src="assets/qr_facebook.svg" alt="Facebook QR" style="width:112px;height:112px"><span>Facebook</span>
+        </a>
+        <a class="qr-slide-card" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978350" target="_blank" rel="noopener noreferrer" style="padding:12px">
+          <img src="assets/qr_ebook.svg" alt="eBook 구매 QR" style="width:112px;height:112px"><span>eBook 구매</span>
         </a>`;
       A(qrBox, 'fade', 0.2, { dur: 0.45 });
 
       const hero = h('div', 'abs', el);
-      hero.style.cssText = 'left:110px;top:210px;width:1280px';
+      hero.style.cssText = 'left:110px;top:210px;width:1200px';
       h('div', 'h1', hero, '감으로 고치는 AI는 버려라:<br>데이터 기반 <span class="hl">루프 엔지니어링 마스터</span>').style.cssText = 'font-size:66px;line-height:1.18';
       h('div', 'b1', hero, '<b>3세대 에이전트 퍼스트</b>부터 실무 3대 Eval·LangGraph·Langfuse까지,<br>5시간 만에 끝내는 <b>1인 멀티 프로젝트 실전 아키텍처</b>').style.cssText = 'margin-top:26px;color:#AEB8D3';
       A(hero, 'up', 0.12, { dur: 0.55 });

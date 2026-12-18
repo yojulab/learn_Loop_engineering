@@ -34,14 +34,18 @@
           </div>
           <div class="h3" style="margin-top:12px">오상훈 대표 <span class="b2" style="font-weight:600;color:var(--fg2)">· 22년 차 대형 SI 아키텍트 &amp; AI/RAG 전문 연구원</span></div>
         </div>
-        <div style="display:flex;gap:14px;flex:none">
-          <a href="https://www.linkedin.com/in/oh-sanghun-5a5b11b9/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;background:#F6F8FC;border:1.5px solid var(--ln);border-radius:14px;padding:10px 14px;text-align:center">
-            <img src="assets/qr_linkedin.svg" alt="LinkedIn QR" style="width:104px;height:104px;display:block;margin:0 auto">
-            <div class="cap" style="margin-top:6px;font-size:16px;color:var(--blue-d)">LinkedIn</div>
+        <div style="display:flex;gap:12px;flex:none">
+          <a href="https://www.linkedin.com/in/oh-sanghun-5a5b11b9/" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;background:#F6F8FC;border:1.5px solid var(--ln);border-radius:14px;padding:10px 12px;text-align:center">
+            <img src="assets/qr_linkedin.svg" alt="LinkedIn QR" style="width:94px;height:94px;display:block;margin:0 auto">
+            <div class="cap" style="margin-top:6px;font-size:15px;color:var(--blue-d)">LinkedIn</div>
           </a>
-          <a href="https://www.facebook.com/otter.oh" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;background:#F6F8FC;border:1.5px solid var(--ln);border-radius:14px;padding:10px 14px;text-align:center">
-            <img src="assets/qr_facebook.svg" alt="Facebook QR" style="width:104px;height:104px;display:block;margin:0 auto">
-            <div class="cap" style="margin-top:6px;font-size:16px;color:var(--blue-d)">Facebook</div>
+          <a href="https://www.facebook.com/otter.oh" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;background:#F6F8FC;border:1.5px solid var(--ln);border-radius:14px;padding:10px 12px;text-align:center">
+            <img src="assets/qr_facebook.svg" alt="Facebook QR" style="width:94px;height:94px;display:block;margin:0 auto">
+            <div class="cap" style="margin-top:6px;font-size:15px;color:var(--blue-d)">Facebook</div>
+          </a>
+          <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013978350" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;background:#F6F8FC;border:1.5px solid var(--ln);border-radius:14px;padding:10px 12px;text-align:center">
+            <img src="assets/qr_ebook.svg" alt="eBook 구매 QR" style="width:94px;height:94px;display:block;margin:0 auto">
+            <div class="cap" style="margin-top:6px;font-size:15px;color:var(--blue-d)">eBook 구매</div>
           </a>
         </div>
       </div>
